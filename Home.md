@@ -172,16 +172,16 @@ public static void main(String[] args)
 
 ## sort array
 
-package sortarray;
+package sort;
 
 
-public class Sortarray {
+public class Sort {
 
 
 public int[] arr1;
 
 
-public Sortarray(int[] a){
+public Sort(int[] a){
 
 
 this.arr1=a;
@@ -210,7 +210,7 @@ for(int i=0;i<this.arr1.length;i++)
 }
 
 
-public void sortarraymethd()
+public void sort()
 
 
 {
@@ -261,7 +261,7 @@ public static void main(String[] args) {
 int[] a={9,0,2,3,1,6,7,8,4,5};
 
 
-Sortarray srt=new Sortarray(a);
+Sort srt=new Sort(a);
 
 
 System.out.println("\n array before sorting");
@@ -273,7 +273,7 @@ srt.display();
 System.out.println("\n array after sorting");
 
 
-srt.sortarraymethd();
+srt.sort();
 
 
 srt.display();
@@ -284,4 +284,3 @@ srt.display();
 
 }
 
-Status API Training Shop Blog About
